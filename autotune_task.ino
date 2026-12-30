@@ -87,7 +87,7 @@ void autotune_manual_task() {
     apply_pw_center_solo(pwCh);
     flush_voice_pwm();
   } else {
-    const uint16_t muteVal = (currentDCO & 1) ? 0 : MUTE_PW_CHANNEL;
+    const uint16_t muteVal = osc_pw_mute_level(currentDCO);
     for (uint8_t ch = 0; ch < NUM_PW_CHANNELS; ch++) {
       if (PW_PINS[ch] != PW_PIN_UNASSIGNED) {
         voice_write_pw(ch, muteVal);

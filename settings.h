@@ -306,6 +306,10 @@
 #define AMP_TARGET_DUTY_OSC_A 0.50f
 #define AMP_TARGET_DUTY_OSC_B 0.38f
 
+// Osc B (DG411 2I-I triangle core) calibration reset-park & PW mute overrides
+#define PIO_PARK_LEVEL_OSC_B  PIO_PARK_LEVEL_TRI
+#define MUTE_PW_CHANNEL_OSC_B 0u
+
 // =======================================================================
 // PRESETS OPTIONS
 // =======================================================================
